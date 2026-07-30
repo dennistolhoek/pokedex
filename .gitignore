@@ -1,2 +1,9 @@
+# compiled binary
 pokedex
+
+# logs
 repl.log
+
+# editor/OS cruft, if applicable
+.vscode/
+.DS_Store
